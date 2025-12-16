@@ -1,2 +1,3 @@
 My second file
 also added second line in second file
+third line added
